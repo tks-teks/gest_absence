@@ -19,7 +19,7 @@ switch ($page) {
 
     case 'etudiants':
         // TODO: À implémenter dans les prochaines étapes
-        echo "Page Étudiants - À venir";
+        echo "Page Étudiants - yomesfans";
         break;
 
     case 'cours':
